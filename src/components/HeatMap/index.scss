@@ -1,0 +1,16 @@
+.heatmap {
+  &__axis .tick line, &__axis .domain {
+    visibility: hidden;
+  }
+  
+  &__cell {
+    stroke: white;
+    stroke-width: 1;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    
+    &:hover {
+      opacity: 0.8 !important;
+    }
+  }
+}

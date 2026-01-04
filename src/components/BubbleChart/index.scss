@@ -1,0 +1,10 @@
+.bubble-chart {
+  &__bubble {
+    cursor: pointer;
+    transition: all 0.2s ease;
+    
+    &:hover {
+      opacity: 1 !important;
+    }
+  }
+}

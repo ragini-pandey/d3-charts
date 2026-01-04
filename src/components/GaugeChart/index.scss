@@ -1,0 +1,27 @@
+.gauge-chart {
+  &__background {
+    fill: #e0e0e0;
+    opacity: 0.3;
+  }
+
+  &__value {
+    filter: drop-shadow(0 2px 4px rgba(102, 126, 234, 0.3));
+  }
+
+  &__value-text {
+    font-weight: 700;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+
+  &__label {
+    font-weight: 500;
+    opacity: 0.8;
+  }
+
+  &__limit {
+    fill: #667eea;
+    font-size: 12px;
+    font-weight: 500;
+    opacity: 0.7;
+  }
+}

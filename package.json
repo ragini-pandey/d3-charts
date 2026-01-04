@@ -1,0 +1,64 @@
+{
+  "name": "d3-charts",
+  "version": "0.1.0",
+  "description": "A collection of interactive D3.js chart components built with React",
+  "author": "Abhishek Deshmukh",
+  "license": "MIT",
+  "keywords": [
+    "d3",
+    "charts",
+    "react",
+    "data-visualization",
+    "graphs",
+    "analytics"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/d3-charts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/d3-charts/issues"
+  },
+  "private": true,
+  "dependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.1",
+    "@testing-library/user-event": "^14.6.1",
+    "classnames": "^2.5.1",
+    "d3": "^7.9.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-scripts": "^5.0.1",
+    "sass": "^1.97.1",
+    "typescript": "^5.7.2"
+  },
+  "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "@types/jest": "^29.5.14",
+    "@types/node": "^22.10.5",
+    "@types/react": "^19.0.6",
+    "@types/react-dom": "^19.0.3"
+  },
+  "scripts": {
+    "start": "PORT=8080 react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": "react-app"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+}

@@ -1,0 +1,29 @@
+.multi-line-chart {
+  &__line {
+    filter: drop-shadow(0 2px 4px rgba(102, 126, 234, 0.3));
+    transition: stroke-width 0.2s ease;
+    
+    &:hover {
+      stroke-width: 4px;
+    }
+  }
+  
+  &__point {
+    stroke: white;
+    stroke-width: 2;
+    transition: r 0.2s ease;
+    
+    &:hover {
+      r: 6;
+    }
+  }
+}
+
+.legend {
+  font-size: 12px;
+  
+  &-text {
+    fill: #667eea;
+    font-weight: 500;
+  }
+}

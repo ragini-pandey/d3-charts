@@ -1,0 +1,22 @@
+.stacked-bar-chart {
+  &__bar {
+    transition: opacity 0.2s ease;
+    
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+}
+
+.stacked-bar-group {
+  cursor: pointer;
+}
+
+.legend {
+  font-size: 12px;
+  
+  &-text {
+    fill: #667eea;
+    font-weight: 500;
+  }
+}

@@ -1,0 +1,13 @@
+.area-chart {
+  &__area {
+    stroke: #667eea;
+    fill: #667eea;
+    opacity: 0.3;
+    filter: drop-shadow(0 2px 4px rgba(102, 126, 234, 0.2));
+  }
+  &__circle {
+    fill: #667eea;
+    stroke: white;
+    stroke-width: 2;
+  }
+}

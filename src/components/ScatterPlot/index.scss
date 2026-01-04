@@ -1,0 +1,12 @@
+.scatter-plot {
+  &__point {
+    fill: #667eea;
+    stroke: white;
+    stroke-width: 2;
+    transition: r 0.2s ease;
+    
+    &:hover {
+      fill: #764ba2;
+    }
+  }
+}

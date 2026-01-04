@@ -1,0 +1,34 @@
+.radar-chart {
+  &__grid-circle {
+    fill: none;
+    stroke: rgba(102, 126, 234, 0.2);
+    stroke-width: 1;
+  }
+
+  &__axis {
+    stroke: rgba(102, 126, 234, 0.3);
+    stroke-width: 1;
+  }
+
+  &__label {
+    fill: #667eea;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  &__area {
+    fill-opacity: 0.3;
+    stroke-width: 2;
+  }
+
+  &__point {
+    stroke: white;
+    stroke-width: 2;
+  }
+}
+
+.legend-text {
+  fill: #667eea;
+  font-size: 12px;
+  font-weight: 500;
+}
